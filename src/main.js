@@ -17,9 +17,11 @@ import {
     ToastService, Toolbar, Tooltip
 } from "primevue";
 import i18n from "./i18n.js";
+import pinia from "./pinia.js";
 
 createApp(App)
     .use(i18n)
+    .use(pinia)
     .use(PrimeVue, {theme: {preset: Material}, ripple: true})
     .use(ConfirmationService)
     .use(DialogService)
